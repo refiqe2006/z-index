@@ -1,0 +1,89 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  
+}
+
+
+.nav{
+    position: fixed;   
+    top: 0;
+    width: 200%;
+    z-index: 2000; 
+    padding: 30px;
+    color: rgb(247, 241, 160);
+    background-color: rgb(19, 165, 163);
+    
+}
+.container {
+    margin-top: 80px;
+    padding: 40px;
+}
+.cards {
+    position: relative; 
+    height: 200px;
+}
+.card {
+    width: 200px;
+    height: 120px;
+    position: absolute;
+}
+
+
+.qirmizi {
+    background: red;
+    top: 20px;
+    left: 20px;
+    z-index: 1;
+}
+.goy {
+    background: rgb(101, 101, 241);
+    top: 60px;
+    left: 60px;
+    z-index: 2;
+}
+
+.duyme {
+    margin-top: 40px;
+    padding: 12px 25px;
+    background: rgb(26, 103, 136);
+    color: white;
+    border: none;
+    transition: 0.3s;
+}
+
+.duyme:hover {
+    transform: scale(1.1);
+}
+
+.overlay {
+    position: fixed;
+    top:0;
+    left:0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000; 
+}
+
+.mod {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.close {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px;
+    background: red;
+    color: white;
+  
+}
+
